@@ -1,1 +1,5 @@
-Welcome to the FutLabBaseDeDatos wiki!
+# Motivación
+Nuestra gran motivación de este proyecto es que aprenderemos a utilizar nuevos lenguajes de programación o utilizar lenguajes poco que hemos utilizado muy poco. Esto nos servira para que en un futuro podamos adaptarnos mas fácilmente a otros lenguajes que utilizaran en otras empresas. Aparte, siempre nos hizo ilusión hacer una aplicación de móvil nuestra.
+
+# Descripción del proyecto
+Nuestro proyecto tratara sobre los cursos de futbol que existen online. Tendra un sistema de compra donde el usuario que ha iniciado sesion y ha comprado un curso podra acceder a el y hacerlo. Obviamente el meter toda la informacion del curso no estara disponible pero haremos todo esto para que veais como podemos manejar datos de una base de datos, conectarlo al android studio(Java) y hacer una gestion de pago, esto serio un resumen breve del proyecto pero contendrá bastante información y con lenguajes con los que no tenemos mucha experiencia, como JavaScript.
