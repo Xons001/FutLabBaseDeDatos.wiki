@@ -1,12 +1,12 @@
 # Tareas
-1. Hacer base de datos con datos por defecto.
-2. Hacer conexión de PostgreSQL con Node.js.
+1. Hacer base de datos con datos por defecto. X
+2. Hacer conexión de PostgreSQL con Node.js. X
 3. Hacer los wireframes.
-4. Crear ventana de login al iniciar la aplicación.
-5. Crear ventana de registro.
+4. Crear ventana de login al iniciar la aplicación. X
+5. Crear ventana de registro. X
 6. Hacer el insert con Node.js de cliente para el registro.
 7. Hacer el código java donde recogerá el código del insert de Node.js
-8. Hacer la consulta en Node.js donde recogerá los datos del cliente que ha iniciado sesión.
+8. Hacer la consulta en Node.js donde recogerá los datos del cliente que ha iniciado sesión. X
 9. Encriptar las contraseñas del cliente con SHA.
 10. A la hora de pulsar el botón iniciar tiene que detectar si ha iniciado sesión el admin o un cliente de la base de datos.
 11. Aplicar el insert del registro hecho con Node.js en el proyecto android con java.
