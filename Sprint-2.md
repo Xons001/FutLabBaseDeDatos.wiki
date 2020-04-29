@@ -1,7 +1,11 @@
 # Sprint 2
 ## Alberto Pachon
-
-
+9. Encriptar las contraseñas del cliente con SHA.(4 horas)
+15. Crear tres fragmentos en la ventana de cuando el cliente inicie sesión.(6 Horas)
+16. Crear el fragmento 1 que sera un carrusel de los cursos mas destacados de FutbolLab.(2 Horas)
+17. Crear el fragmento 2 que se vera la lista de todos los cursos disponibles en la aplicación.(2 Horas)
+18. Crear el fragmento 3 donde se vera la lista de todos los cursos comprados de este cliente.(2 Horas)
+19. Hacer la consulta Node.js donde se verán todos los cursos disponibles y otra consulta donde se verán todos los cursos comprados del cliente.(4 Horas)
 ## Sean Saez Fuller
 3. Hacer los wireframes. (1 hora)
 6. Hacer el insert con Node.js de cliente para el registro. (2 horas)
