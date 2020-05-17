@@ -4,7 +4,7 @@
 
 # Ventana registro
 
-https://github.com/Xons001/FutLabBaseDeDatos/blob/master/wireframes/registro.png
+![](https://github.com/Xons001/FutLabBaseDeDatos/blob/master/wireframes/registro.png)
 
 # Ventana cliente
 ![](https://github.com/Xons001/FutLabBaseDeDatos/blob/master/wireframes/ventana_cliente.png)
