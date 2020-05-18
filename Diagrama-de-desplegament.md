@@ -1,1 +1,1 @@
-![](https://github.com/Xons001/FutLabBaseDeDatos/blob/master/diagrama_desplegament/Diagrama%20de%20desplegament%202020.png)
+![](https://github.com/Xons001/FutLabBaseDeDatos/blob/master/diagrama_desplegament/diagrama_desplegament2020.png)
